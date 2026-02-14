@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cloudy</title>
+    <!-- Modern Google Font -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <!-- FontAwesome for professional icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="sunny">
+    <!-- Background class changes based on weather -->
+
+    <div class="app-shell">
+      <!-- 1. TOP NAVIGATION / SEARCH -->
+      <header class="phone-header">
+        <div class="search-box">
+          <input
+            type="text"
+            id="city-search"
+            placeholder="Search for a city..."
+          />
+          <button id="search-btn"><i class="fas fa-search"></i></button>
+        </div>
+        <div class="location-info">
+          <h1 id="current-city">Nairobi, KE</h1>
+          <p id="current-date">Saturday, Feb 14</p>
+        </div>
+      </header>
+
+      <!-- WRAPPER FOR SCROLLABLE CONTENT -->
+      <div class="content-wrapper">
+        <!-- FLEX/GRID LAYOUT FOR LAPTOP VS MOBILE -->
+        <div class="main-layout">
+          <!-- 2. MAIN WEATHER HERO -->
+          <main class="weather-hero">
+            <div class="main-temp-container">
+              <h2 id="main-temp">28</h2>
+              <span class="deg-main">°</span>
+            </div>
+            <p id="weather-description">Mostly Sunny</p>
+            <div class="weather-icon-box">
+              <i id="main-weather-icon" class="fas fa-sun"></i>
+            </div>
+            <div class="hi-lo">
+              <span>High: 31°</span>
+              <span>Low: 19°</span>
+            </div>
+          </main>
+
+          <!-- 3. GLASSMORPHIC STATS & FORECAST -->
+          <div class="glass-container">
+            <!-- Hourly Forecast (Horizontal Scroll) -->
+            <section class="forecast-section">
+              <h3>Hourly Forecast</h3>
+              <div class="hourly-scroll">
+                <div class="hour-card">
+                  <span>Now</span>
+                  <i class="fas fa-sun mini-icon"></i>
+                  <span>28°</span>
+                </div>
+                <div class="hour-card">
+                  <span>2PM</span>
+                  <i class="fas fa-sun mini-icon"></i>
+                  <span>29°</span>
+                </div>
+                <div class="hour-card">
+                  <span>3PM</span>
+                  <i class="fas fa-cloud-sun mini-icon"></i>
+                  <span>30°</span>
+                </div>
+                <div class="hour-card">
+                  <span>4PM</span>
+                  <i class="fas fa-cloud mini-icon"></i>
+                  <span>28°</span>
+                </div>
+                <div class="hour-card">
+                  <span>5PM</span>
+                  <i class="fas fa-cloud-showers-heavy mini-icon"></i>
+                  <span>26°</span>
+                </div>
+                <div class="hour-card">
+                  <span>6PM</span>
+                  <i class="fas fa-moon mini-icon"></i>
+                  <span>23°</span>
+                </div>
+              </div>
+            </section>
+
+            <!-- Detailed Stats Grid -->
+            <section class="details-grid">
+              <div class="stat-box">
+                <label><i class="fas fa-droplet"></i> HUMIDITY</label>
+                <p id="stat-humidity">45%</p>
+                <div class="progress-bar">
+                  <div class="fill" style="width: 45%"></div>
+                </div>
+              </div>
+              <div class="stat-box">
+                <label><i class="fas fa-wind"></i> WIND</label>
+                <p id="stat-wind">12 km/h</p>
+                <span>North-East</span>
+              </div>
+              <div class="stat-box">
+                <label><i class="fas fa-sun"></i> UV INDEX</label>
+                <p id="stat-uv">High</p>
+                <span>Use sunscreen</span>
+              </div>
+              <div class="stat-box">
+                <label><i class="fas fa-eye"></i> VISIBILITY</label>
+                <p id="stat-vis">10 km</p>
+                <span>Clear sky</span>
+              </div>
+            </section>
+          </div>
+          <!-- End Glass Container -->
+        </div>
+        <!-- End Main Layout -->
+
+        <!-- FOOTER / STEM CREDIT -->
+        <footer class="phone-footer">
+          <p>Pixel Academy . STEM Smart Farm Project</p>
+        </footer>
+      </div>
+      <!-- End Content Wrapper -->
+    </div>
+
+    <!-- Script for a tiny bit of "Phone Logic" -->
+    <script src="script.js"></script>
+  </body>
+</html>
